@@ -1,0 +1,10 @@
+[package]
+name = "spine3.8_macroquad_demo"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+macroquad = { git = "https://github.com/not-fl3/macroquad" }
+rusty_spine = { git = "https://github.com/jabuwu/rusty_spine3.8" }
+serde_json = "1.0.145"
+
